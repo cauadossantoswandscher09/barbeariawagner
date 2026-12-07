@@ -1,0 +1,14 @@
+{
+  "name": "lac-barbearia",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Site e sistema de gestão da LAC Barbearia: agendamentos, serviços, produtos e vendas.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
